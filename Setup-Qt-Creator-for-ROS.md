@@ -35,8 +35,8 @@ If version 3.3.1 or higher was installed you are able to set the theme to dark f
 ## 1.4 Set ROS Code Format
   1. Open Qt Creator
   2. Goto: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>C++</kbd> > <kbd>Code Style</kbd>
-  3. Select <kbd>Import…</kbd> and browse to the file downloaded in step 1. The Current Settings should say ROS.
-  4. Goto: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Qt Quick</kbd> > <kbd>Code Style</kbd> and repeat step 4.
+  3. Select ROS from the Current Settings drop down list.
+  4. Goto: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Qt Quick</kbd> > <kbd>Code Style</kbd> and repeat step 3.
   5. Also need to change indent size to 2 space: <kbd>Tools</kbd> > <kbd>Options</kbd> > <kbd>Text Editor</kbd> > <kbd>Behavior</kbd>
 
 <a name="section1.5"/>
