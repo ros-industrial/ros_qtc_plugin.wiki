@@ -10,3 +10,7 @@ If you'd like to contribute to the development of the ROS Qt Creator Plug-in, yo
 ## Use
 
 See the sidebar for additional pages that describe how to make the most out of your usage of this plugin.
+
+## Tutorials
+1. [How to create a catkin workspace.](https://www.youtube.com/watch?v=GqBzI7O9h8A)
+2. [How to configure the run and build settings.](https://www.youtube.com/watch?v=5Y9Bz3nh0g0)
