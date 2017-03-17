@@ -1,5 +1,5 @@
 Table of Contents
-******************
+===============
 * `1.1 Setup`_
     * `1.1.1 Download development packages`_
         * `1.1.1.1 Installation Procedure for Ubuntu 14.04`_  
