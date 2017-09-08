@@ -69,7 +69,7 @@ Note: Instruction 2 can can be repeated to get the latest updates for Qt Creator
 
       qtcreator
 
-#. To verify that the plugin exist, goto File>New File or Project>Projects>Other Project>Import ROS Workspace. If the Import ROS Workspace is present then everything built correctly and is ready for development and testing.
+#. To verify that the plugin exist, goto File>New File or Project>Projects>Other Project>ROS Workspace. If the ROS Workspace is present then everything built correctly and is ready for development and testing.
 
 1.5 Debug issues with Plugin
 ===============
