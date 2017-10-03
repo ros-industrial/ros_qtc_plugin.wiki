@@ -32,17 +32,16 @@ If version 3.3.1 or higher was installed you are able to set the theme to dark f
 
 3.4 Set ROS Code Format
 ===============
-#. Open Qt Creator
-#. Goto: :kbd:`Tools` > :kbd:`Options` > :kbd:`C++` > :kbd:`Code Style`
-#. Select ROS from the Current Settings drop down list.
-#. Also need to change indent size to 2 space: :kbd:`Tools` > :kbd:`Options` > :kbd:`Text Editor` > :kbd:`Behavior`
+1. Open Qt Creator
+2. On the sidebar: :kbd:`Projects` > :kbd:`Editor`
+    * Changing it globally at :kbd:`Tools` > :kbd:`Options` > :kbd:`C++` or within :kbd:`Projects` > :kbd:`Code Style` does not work.
 
 3.5 Setup Clang Formatting
 ===============
 #. Install Clang `sudo apt-get install clang-format-3.6`
 #. Goto: :kbd:`Tools` > :kbd:`Options` > :kbd:`Environment` > :kbd:`External Tools`
 #. Select: :kbd:`Add` > :kbd:`Add Tool`
-#. Fill in the information bellow.
+#. Fill in the information below.
     * Description: Clang Cpp Format
     * Executable: /usr/bin/clang-format-3.6
     * Arguments::
