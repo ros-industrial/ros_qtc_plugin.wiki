@@ -1,2 +1,2 @@
-ROS Qt Creator Plug-in wiki can be found `here <http://ros-industrial.github.io/ros_qtc_plugin/>`_.
+ROS Qt Creator Plug-in wiki can be found `here <https://ros-qtc-plugin.readthedocs.io>`_.
 ===================================================================================================
